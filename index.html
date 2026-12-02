@@ -241,12 +241,20 @@ const WORD_LISTS = [
     ["rely","when you know you can trust or count on someone","I rely on my mom to help me with homework."],
   ]},
   // Meanings below are word for word from the school sheet (photo IMG_0260).
-  { id:"u2w5", unit:"Unit 2: Our Community", title:"Follow the Map", week:"Week 5", thisWeek:true, words:[
+  { id:"u2w5", unit:"Unit 2: Our Community", title:"Follow the Map", week:"Week 5", words:[
     ["locate","to find","I can locate my school on the map."],
     ["route","the road or way to take to get somewhere","We took the shortest route to the park."],
     ["height","how tall something is","The doctor measured my height."],
     ["model","small copy of something large","I built a model of a castle with blocks."],
     ["separate","keeping two or more things apart from each other","We separate the red socks from the white socks."],
+  ]},
+  // Meanings below are word for word from the school sheet (photo CB9B7755, 2026-12-02).
+  { id:"u3w1", unit:"Unit 3: Changes Over Time", title:"What Time Is It?", week:"Week 1", thisWeek:true, words:[
+    ["immediately","doing something right away without waiting","When the bell rang, we lined up immediately."],
+    ["schedule","timetable showing when things will happen","The class schedule shows that art comes after lunch."],
+    ["occasion","a special time or event","A birthday is a special occasion."],
+    ["weekend","Saturday and Sunday","We go to the park on the weekend."],
+    ["calendar","a chart that shows the days, weeks, and months in a year","Mom hung a new calendar on the kitchen wall."],
   ]},
 ];
 
@@ -303,14 +311,19 @@ const MORE_SENTENCES = {
   height:["The nurse wrote down my height and weight.","You must be a certain height to go on this ride.","Dad marked my height on the wall.","A giraffe's great height helps it reach leaves."],
   model:["We made a model of the solar system.","My brother built a model of a plane.","The little house is a model of our school.","This toy ship is a model of a real one."],
   separate:["Please separate the forks from the spoons.","We separate paper from plastic to recycle it.","A fence will separate the cows from the horses.","The twins sit at separate tables."],
+  immediately:["Mom said to come inside immediately.","When I fell, my friend helped me up immediately.","The puppy immediately ran to get the ball.","The ice cream began to melt immediately in the hot sun."],
+  schedule:["The bus schedule tells us when the next bus will come.","Our morning schedule starts with reading time.","The teacher wrote the day's schedule on the board.","We made a schedule for bath, story, and bedtime."],
+  occasion:["Grandma's wedding was a happy occasion.","The first day of school is a big occasion.","Thanksgiving is an occasion when families eat together.","Losing my first tooth was an exciting occasion."],
+  weekend:["We have no school this weekend.","I sleep late on the weekend.","Every weekend, Dad makes pancakes on Sunday morning.","Last weekend, we went to the beach on Saturday."],
+  calendar:["Look at the calendar to see what day it is.","Our calendar has a picture for every month.","Each night, I cross off a day on my calendar.","The calendar shows that my birthday is in June."],
 };
 
 /* Words whose meanings are too close to be fair wrong answers for each other. */
 const TOO_CLOSE = [["enjoy","admire"],["depend","rely"],["relationship","connections"],["physical","exercise"],["community","city"],["equipment","materials"]];
 
 /* Sentence Puzzle: wrong answers that would also make sense in this word's sentence, so they are never offered.
-   Checked by hand for all 250 sentences (one word, several sentences: a wrong answer listed here is left out for all of them). Choices come from the word's own week. */
-const ALSO_FITS = {learn:["recognize"],city:["country"],deliver:["collect"],collect:["deliver"],physical:["difficult","exercise"],exhausted:["difficult"],difficult:["exhausted"],community:["equipment"],equipment:["occupation"],materials:["shelter"],collapsed:["refused"],furious:["collapsed"],admire:["enjoy"],enjoy:["admire"],leadership:["connections"]};
+   Checked by hand for all 275 sentences (one word, several sentences: a wrong answer listed here is left out for all of them). Choices come from the word's own week. */
+const ALSO_FITS = {learn:["recognize"],city:["country"],deliver:["collect"],collect:["deliver"],physical:["difficult","exercise"],exhausted:["difficult"],difficult:["exhausted"],community:["equipment"],equipment:["occupation"],materials:["shelter"],collapsed:["refused"],furious:["collapsed"],admire:["enjoy"],enjoy:["admire"],leadership:["connections"],schedule:["calendar"],calendar:["schedule"]};
 const SENTENCE_EXTRA = {physical:["hibernate"]}; // this week has too few fair wrong answers left
 
 const PLAYER = "";
