@@ -249,12 +249,20 @@ const WORD_LISTS = [
     ["separate","keeping two or more things apart from each other","We separate the red socks from the white socks."],
   ]},
   // Meanings below are word for word from the school sheet (photo CB9B7755, 2026-12-02).
-  { id:"u3w1", unit:"Unit 3: Changes Over Time", title:"What Time Is It?", week:"Week 1", thisWeek:true, words:[
+  { id:"u3w1", unit:"Unit 3: Changes Over Time", title:"What Time Is It?", week:"Week 1", words:[
     ["immediately","doing something right away without waiting","When the bell rang, we lined up immediately."],
     ["schedule","timetable showing when things will happen","The class schedule shows that art comes after lunch."],
     ["occasion","a special time or event","A birthday is a special occasion."],
     ["weekend","Saturday and Sunday","We go to the park on the weekend."],
     ["calendar","a chart that shows the days, weeks, and months in a year","Mom hung a new calendar on the kitchen wall."],
+  ]},
+  // Meanings below are word for word from the school sheet (photo PHOTO-2026-12-09, Mr. A Rm.99).
+  { id:"u3w2", unit:"Unit 3: Changes Over Time", title:"Watch It Grow!", week:"Week 2", thisWeek:true, words:[
+    ["assist","to help","I will assist my teacher by passing out the papers."],
+    ["bloom","when flower buds open","The tulips bloom and show their red petals."],
+    ["grasped","held tightly","I grasped the rope so I would not fall."],
+    ["spied","noticed or saw","From my window, I spied a red bird in the tree."],
+    ["sprout","when seeds begin to grow","The seeds will sprout after we water them."],
   ]},
 ];
 
@@ -316,13 +324,18 @@ const MORE_SENTENCES = {
   occasion:["Grandma's wedding was a happy occasion.","The first day of school is a big occasion.","Thanksgiving is an occasion when families eat together.","Losing my first tooth was an exciting occasion."],
   weekend:["We have no school this weekend.","I sleep late on the weekend.","Every weekend, Dad makes pancakes on Sunday morning.","Last weekend, we went to the beach on Saturday."],
   calendar:["Look at the calendar to see what day it is.","Our calendar has a picture for every month.","Each night, I cross off a day on my calendar.","The calendar shows that my birthday is in June."],
+  assist:["Can you assist me with this heavy box?","The nurse will assist the doctor.","Big kids assist the little kids on the bus.","I like to assist Dad when he cooks dinner."],
+  bloom:["Sunflowers bloom with big yellow petals.","We watched the roses bloom into big red flowers.","The cactus will bloom with a pretty pink flower.","The buds on the apple tree bloom into white flowers."],
+  grasped:["The baby grasped my finger with her tiny hand.","Dad grasped my hand as we crossed the busy street.","The monkey grasped the branch with its strong tail.","She grasped the bat with both hands and swung."],
+  spied:["The cat spied a mouse across the room.","We spied a rainbow in the sky after the rain.","Far out at sea, we spied a big whale.","The pirate spied an island through his telescope."],
+  sprout:["Seeds need water and sun to sprout.","It takes a few days for the seeds to sprout.","A tiny green stem will sprout from the seed.","The grass seeds began to sprout in the yard."],
 };
 
 /* Words whose meanings are too close to be fair wrong answers for each other. */
 const TOO_CLOSE = [["enjoy","admire"],["depend","rely"],["relationship","connections"],["physical","exercise"],["community","city"],["equipment","materials"]];
 
 /* Sentence Puzzle: wrong answers that would also make sense in this word's sentence, so they are never offered.
-   Checked by hand for all 275 sentences (one word, several sentences: a wrong answer listed here is left out for all of them). Choices come from the word's own week. */
+   Checked by hand for all 300 sentences (one word, several sentences: a wrong answer listed here is left out for all of them). Choices come from the word's own week. */
 const ALSO_FITS = {learn:["recognize"],city:["country"],deliver:["collect"],collect:["deliver"],physical:["difficult","exercise"],exhausted:["difficult"],difficult:["exhausted"],community:["equipment"],equipment:["occupation"],materials:["shelter"],collapsed:["refused"],furious:["collapsed"],admire:["enjoy"],enjoy:["admire"],leadership:["connections"],schedule:["calendar"],calendar:["schedule"]};
 const SENTENCE_EXTRA = {physical:["hibernate"]}; // this week has too few fair wrong answers left
 
